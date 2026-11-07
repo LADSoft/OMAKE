@@ -128,9 +128,9 @@ $(NAME).exe: $(MAIN_DEPENDENCIES) $(LIB_DEPENDENCIES) $(_LIBDIR)\$(NAME)$(LIB_EX
 
 
 %.exe: %.c
-	$(CC) -nologo $^
+	$(CC) /nologo $^
 
 %.exe: %.cpp
-	$(CC) -nologo $^
+	$(CC) /nologo $^
 
 endif
